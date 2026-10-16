@@ -11,4 +11,12 @@ C'est car youtube n'est pas seulement composé de vidéo à but de divertiseemen
 
 
 
-sources : https://fr.wikipedia.org/wiki/YouTube#Formation_en_ligne
+
+{| class ="wikitable"
+style ="margin:auto"
+! Pour !! Contre
+|-   ||
+|}
+
+===sources=== 
+#https://fr.wikipedia.org/wiki/YouTube#Formation_en_ligne
