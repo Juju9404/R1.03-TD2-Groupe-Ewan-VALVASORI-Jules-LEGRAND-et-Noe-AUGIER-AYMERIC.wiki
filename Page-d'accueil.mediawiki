@@ -1,10 +1,7 @@
-# Qu'est ce que Youtube ?
+= Qu'est ce que Youtube ?
 
 
-*Aujourd'hui vous allez apprendre et comprendre l'histoire de la plateforme de visionnage de vidéos la plus connue : **Youtube***
-
-### Sommaire :
-
+''Aujourd'hui vous allez apprendre et comprendre l'histoire de la plateforme de visionnage de vidéos la plus connue : ''Youtube'''
 
 == 1. Introduction ==
 
