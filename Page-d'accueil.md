@@ -14,7 +14,6 @@
    - [3.2 L’algorithme de recommandation](#32-lalgorithme-de-recommandation)
 - [4. Le modèle économique](#4-le-modèle-économique)
 - [5. Conclusion](#5-conclusion)
-## 1. Introduction
 
 ## 1. Introduction
 
