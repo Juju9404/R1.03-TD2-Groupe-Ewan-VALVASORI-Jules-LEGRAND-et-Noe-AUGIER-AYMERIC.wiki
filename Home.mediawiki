@@ -1,10 +1,10 @@
 
 
-* [https://github.com/Juju9404/R1.03-TD2-Groupe-Ewan-VALVASORI-Jules-LEGRAND-et-Noe-AUGIER-AYMERIC/wiki/Introduction 1. Introduction]
-* [https://github.com/Juju9404/R1.03-TD2-Groupe-Ewan-VALVASORI-Jules-LEGRAND-et-Noe-AUGIER-AYMERIC/wiki/Histoire-de-youtube 2. Histoire de YouTube]
-* [https://github.com/Juju9404/R1.03-TD2-Groupe-Ewan-VALVASORI-Jules-LEGRAND-et-Noe-AUGIER-AYMERIC/wiki/Fonctionnement-de-Youtube 3. Fonctionnement]
-* [https://github.com/Juju9404/R1.03-TD2-Groupe-Ewan-VALVASORI-Jules-LEGRAND-et-Noe-AUGIER-AYMERIC/wiki/Les-YTP 4. YTP (Troll)]
-* [https://github.com/Juju9404/R1.03-TD2-Groupe-Ewan-VALVASORI-Jules-LEGRAND-et-Noe-AUGIER-AYMERIC/wiki/Le-mod%C3%A8le-%C3%A9conomique 5. Le modèle économique]
-* [https://github.com/Juju9404/R1.03-TD2-Groupe-Ewan-VALVASORI-Jules-LEGRAND-et-Noe-AUGIER-AYMERIC/wiki/Impact-social-de-Youtube 6. Impact social de YouTube]
-* [https://github.com/Juju9404/R1.03-TD2-Groupe-Ewan-VALVASORI-Jules-LEGRAND-et-Noe-AUGIER-AYMERIC/wiki/conclusion 7. Conclusion]
+* [https://github.com/Juju9404/R1.03-TD2-Groupe-Ewan-VALVASORI-Jules-LEGRAND-et-Noe-AUGIER-AYMERIC/wiki/1._Introduction 1. Introduction]
+* [https://github.com/Juju9404/R1.03-TD2-Groupe-Ewan-VALVASORI-Jules-LEGRAND-et-Noe-AUGIER-AYMERIC/wiki/2._Histoire-de-youtube 2. Histoire de YouTube]
+* [https://github.com/Juju9404/R1.03-TD2-Groupe-Ewan-VALVASORI-Jules-LEGRAND-et-Noe-AUGIER-AYMERIC/wiki/3._Fonctionnement-de-Youtube 3. Fonctionnement]
+* [https://github.com/Juju9404/R1.03-TD2-Groupe-Ewan-VALVASORI-Jules-LEGRAND-et-Noe-AUGIER-AYMERIC/wiki/4._Les-YTP 4. YTP (Troll)]
+* [https://github.com/Juju9404/R1.03-TD2-Groupe-Ewan-VALVASORI-Jules-LEGRAND-et-Noe-AUGIER-AYMERIC/wiki/5._Le-mod%C3%A8le-%C3%A9conomique 5. Le modèle économique]
+* [https://github.com/Juju9404/R1.03-TD2-Groupe-Ewan-VALVASORI-Jules-LEGRAND-et-Noe-AUGIER-AYMERIC/wiki/6._Impact-social-de-Youtube 6. Impact social de YouTube]
+* [https://github.com/Juju9404/R1.03-TD2-Groupe-Ewan-VALVASORI-Jules-LEGRAND-et-Noe-AUGIER-AYMERIC/wiki/7._Conclusion 7. Conclusion]
 
