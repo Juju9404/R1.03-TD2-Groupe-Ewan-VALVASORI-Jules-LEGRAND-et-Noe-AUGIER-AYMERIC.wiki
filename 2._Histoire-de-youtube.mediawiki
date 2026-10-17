@@ -10,12 +10,9 @@ YouTube a été fondé le '''14 février 2005''' par trois anciens employés de 
 * Elle dure seulement '''18 secondes''' et a été filmée au zoo de San Diego
 * Le site a été ouvert officiellement au public à la fin de l'année 2005
 
-<table width="100%">
-<tr>
-<td width="50%"><img src="https://raw.githubusercontent.com/Juju9404/R1.03-TD2-Groupe-Ewan-VALVASORI-Jules-LEGRAND-et-Noe-AUGIER-AYMERIC/main/ytbcrea.webp" width="100%" alt="Les fondateurs de YouTube"></td>
-<td width="50%" valign="middle">''Les fondateurs de YouTube''<br>Ils ont lancé la plateforme en 2005, avec l'idée de permettre à tout le monde de partager des vidéos facilement.</td>
-</tr>
-</table>
+<img src="https://raw.githubusercontent.com/Juju9404/R1.03-TD2-Groupe-Ewan-VALVASORI-Jules-LEGRAND-et-Noe-AUGIER-AYMERIC/main/ytbcrea.webp" width="420" alt="Les fondateurs de YouTube">
+
+''Les fondateurs de YouTube : ils ont lancé la plateforme en 2005.''
 
 === 2.2 Le rachat par Google ===
 
