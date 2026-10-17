@@ -1,26 +1,59 @@
-== comment youtube fonctione ?==
+== Histoire de YouTube ==
 
-=== création de compte===
-YouTube offre différentes fonctionnalités basées sur la vérification de l'utilisateur, telles que des fonctionnalités standard ou de base telles que le téléchargement de vidéos, la création de listes de lecture et l'utilisation de YouTube Music, avec des limites basées sur l'activité quotidienne (la vérification via le numéro de téléphone ou l'historique des chaînes augmente la disponibilité des fonctionnalités et les limites d'utilisation quotidiennes); les fonctionnalités intermédiaires ou supplémentaires comme les vidéos plus longues (plus de 15 minutes), la diffusion en direct, les miniatures personnalisées et la création de podcasts.
+YouTube est né il y a plus de vingt ans. En peu de temps, ce petit site créé par trois amis est devenu la '''première plateforme de vidéos au monde''', utilisée chaque mois par '''plus de 2 milliards d'utilisateurs connectés'''.
 
-=== droit d'auteurs===
-Au moment du téléchargement d'une vidéo, les utilisateurs de YouTube sont montrés un message leur demandant de ne pas violer les lois sur le droit d'auteur. Malgré ces conseils, de nombreux extraits non autorisés de matériel protégé par le droit d'auteur restent sur YouTube. YouTube ne voit pas de vidéos avant d’être mis en ligne, et il est laissé aux détenteurs de droits d’auteur d’émettre un avis de retrait DMCA conformément aux termes de la Loi sur la limitation de la responsabilité en matière d’atteinte au droit d’auteur en ligne. 
+=== 2.1 La création en 2005 ===
 
+YouTube a été fondé le '''14 février 2005''' par trois anciens employés de la société PayPal : '''Chad Hurley''', '''Steve Chen''' et '''Jawed Karim'''. L'idée était de permettre à n'importe qui de ''partager facilement des vidéos sur Internet'', ce qui était compliqué à l'époque : les vidéos étaient lourdes et les sites ne les lisaient pas toutes de la même façon.
 
-====video identification====
-En juin 2007, YouTube a commencé les essais d'un système de détection automatique de vidéos téléchargées qui enfreignent le droit d'auteur. Le PDG de Google, Eric Schmidt, a considéré ce système comme nécessaire pour résoudre des poursuites telles que celle de Viacom, qui alléguait que YouTube profitait du contenu qu'il n'avait pas le droit de distribuer. Le système, qui s'appelait initialement "Video Identification"[149]][150 et qui est devenu plus tard connu sous le nom d'ID de contenu[151]], crée un fichier d'identification pour le matériel audio et vidéo protégé par le droit d'auteur, et le stocke dans une base de données. Lorsqu'une vidéo est téléchargée, elle est vérifiée par rapport à la base de données et signale la vidéo comme une violation du droit d'auteur si une correspondance est trouvée.[152] Lorsque cela se produit, le propriétaire du contenu a le choix de bloquer la vidéo pour la rendre invisible, de suivre les statistiques de visionnage de la vidéo ou d'ajouter des publicités à la vidéo.
+* La première vidéo, <u>« Me at the zoo »</u>, a été publiée le '''23 avril 2005''' par Jawed Karim
+* Elle dure seulement '''19 secondes''' et a été filmée au zoo de San Diego
+* Une version de test (« bêta ») est ouverte au public au printemps 2005
+* Le site est lancé officiellement à la '''fin de l'année 2005''', avec le soutien d'investisseurs
 
-==les types de youtube==
-===youtube prenium===
+<img src="https://raw.githubusercontent.com/Juju9404/R1.03-TD2-Groupe-Ewan-VALVASORI-Jules-LEGRAND-et-Noe-AUGIER-AYMERIC/main/ytbcrea.webp" width="420" alt="Les fondateurs de YouTube">
 
-YouTube Premium '''(anciennement YouTube Red)''' est le service d'abonnement premium de YouTube. Il offre un streaming sans publicité, un accès à programmation originale, et lecture vidéo en arrière-plan et hors ligne sur les appareils mobiles. YouTube Premium a été initialement annoncé le 12 novembre 2014 comme "Music Key", un abonnement musique streaming service, et était destiné à intégrer et remplacer l'existant Google Play Musique "All Access" service.Le 28 octobre 2015, le service a été relancé sous le nom de YouTube Red, offrant un streaming sans publicité de toutes les vidéos et un accès à du contenu original exclusif. À partir de novembre Catégorie: 2016, Le service a 1,5 millions d'abonnés, avec un million supplémentaire sur une base d'essai gratuit. À partir de juin Catégorie: 2017, la première saison de YouTube Originals avait reçu 250 millions de vues au total.
+''Les fondateurs de YouTube : ils ont lancé la plateforme en 2005.''<br>
+''(Dans l'ordre, de gauche à droite : Chad Hurley, Steve Chen et Jawed Karim)''
 
-=== youtbue music===
-Le 28 septembre 2016, YouTube a nommé Lyor Cohen, le cofondateur de 300 Entertainment et ancien dirigeant de Warner Music Group, le Global Head of Music. Au début de 2018, Cohen a commencé à laisser entrevoir le lancement possible du nouveau service de streaming de musique par abonnement de YouTube, une plate-forme qui concurrencerait d'autres services tels que Spotify et Apple Music. Le 22 mai 2018, la plateforme de streaming musical nommée "YouTube Music" a été lancée pour les personnes qui écoutent principalement de la musique sur YouTube.
+=== 2.2 Le rachat par Google ===
 
-==sources==
-#https://en.wikipedia.org/wiki/YouTube#Features
+Le succès est immédiat : en un an, le site attire des millions de visiteurs. En '''octobre 2006''', Google annonce le rachat de YouTube pour environ '''1,65 milliard de dollars''', payés en actions. Le rachat est finalisé en novembre 2006.
+
+Depuis, YouTube reste une filiale de Google (aujourd'hui Alphabet), ce qui lui a donné les moyens techniques et financiers de se développer dans le monde entier. La plateforme a ensuite ajouté la haute définition, les directs, les applications mobiles et des versions dans des dizaines de langues.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<sub><abbr title="How did you find me !?">[https://www.youtube.com/watch?v=dQw4w9WgXcQ •]</abbr></sub>
+
+=== Le saviez-vous ? ===
+
+* Le nom « YouTube » vient de l'anglais ''you'' (« toi ») et ''tube'', un mot familier pour désigner la télévision
+* Jawed Karim a quitté l'entreprise assez tôt pour reprendre ses études
+* Le premier clip à dépasser '''1 milliard de vues''' est « Gangnam Style », en 2012
+
+=== Les grandes étapes ===
+
+{| border="1" cellpadding="6"
+|-
+! Année !! Événement
+|-
+| 2005 || Création de YouTube et mise en ligne de la première vidéo
+|-
+| 2006 || Rachat par Google
+|-
+| 2007 || Lancement du programme partenaire, qui permet aux créateurs de gagner de l'argent
+|-
+| 2012 || Un premier clip dépasse le milliard de vues
+|-
+| 2015 || Lancement de l'abonnement payant YouTube Red
+|-
+| 2018 || YouTube Red devient YouTube Premium
+|-
+| 2020 || Lancement de YouTube Shorts, les vidéos courtes
+|}
+
+<s>Un simple site de vidéos amateurs</s>
+
+=== En quelques années, YouTube est devenu un média à part entière ===
 
 ----
 
-[https://github.com/Juju9404/R1.03-TD2-Groupe-Ewan-VALVASORI-Jules-LEGRAND-et-Noe-AUGIER-AYMERIC/wiki/2._Histoire-de-youtube ← Page précédente] | [https://github.com/Juju9404/R1.03-TD2-Groupe-Ewan-VALVASORI-Jules-LEGRAND-et-Noe-AUGIER-AYMERIC/wiki/4._Les-YTP Page suivante →]
+[https://github.com/Juju9404/R1.03-TD2-Groupe-Ewan-VALVASORI-Jules-LEGRAND-et-Noe-AUGIER-AYMERIC/wiki/1._Introduction ← Page précédente] | [https://github.com/Juju9404/R1.03-TD2-Groupe-Ewan-VALVASORI-Jules-LEGRAND-et-Noe-AUGIER-AYMERIC/wiki/3._Fonctionnement-de-Youtube Page suivante →]
