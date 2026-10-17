@@ -1,14 +1,15 @@
 == Histoire de YouTube ==
 
-YouTube est né il y a plus de vingt ans. En peu de temps, ce petit site créé par trois amis est devenu la '''première plateforme de vidéos au monde'''.
+YouTube est né il y a plus de vingt ans. En peu de temps, ce petit site créé par trois amis est devenu la '''première plateforme de vidéos au monde''', utilisée chaque mois par '''plus de 2 milliards de personnes''' connectées.
 
 === 2.1 La création en 2005 ===
 
-YouTube a été fondé le '''14 février 2005''' par trois anciens employés de la société PayPal : '''Chad Hurley''', '''Steve Chen''' et '''Jawed Karim'''. L'idée était de permettre à n'importe qui de ''partager facilement des vidéos sur Internet'', ce qui était compliqué à l'époque.
+YouTube a été fondé le '''14 février 2005''' par trois anciens employés de la société PayPal : '''Chad Hurley''', '''Steve Chen''' et '''Jawed Karim'''. L'idée était de permettre à n'importe qui de ''partager facilement des vidéos sur Internet'', ce qui était compliqué à l'époque : les vidéos étaient lourdes et les sites ne les lisaient pas toutes de la même façon.
 
 * La première vidéo, <u>« Me at the zoo »</u>, a été publiée le '''23 avril 2005''' par Jawed Karim
-* Elle dure seulement '''18 secondes''' et a été filmée au zoo de San Diego
-* Le site a été ouvert officiellement au public à la fin de l'année 2005
+* Elle dure seulement '''19 secondes''' et a été filmée au zoo de San Diego
+* Une version de test (« bêta ») est ouverte au public au printemps 2005
+* Le site est lancé officiellement à la '''fin de l'année 2005''', avec le soutien d'investisseurs
 
 <img src="https://raw.githubusercontent.com/Juju9404/R1.03-TD2-Groupe-Ewan-VALVASORI-Jules-LEGRAND-et-Noe-AUGIER-AYMERIC/main/ytbcrea.webp" width="420" alt="Les fondateurs de YouTube">
 
@@ -19,8 +20,15 @@ YouTube a été fondé le '''14 février 2005''' par trois anciens employés de 
 
 Le succès est immédiat : en un an, le site attire des millions de visiteurs. En '''octobre 2006''', Google annonce le rachat de YouTube pour environ '''1,65 milliard de dollars''', payés en actions. Le rachat est finalisé en novembre 2006.
 
-Depuis, YouTube reste une filiale de Google (aujourd'hui Alphabet), ce qui lui a donné les moyens techniques et financiers de se développer dans le monde entier.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<sub><abbr title="How did you find me !?">[https://www.yout-ube.com/watch?v=dQw4w9WgXcQ •]</abbr></sub>
+Depuis, YouTube reste une filiale de Google (aujourd'hui Alphabet), ce qui lui a donné les moyens techniques et financiers de se développer dans le monde entier. La plateforme a ensuite ajouté la haute définition, les directs, les applications mobiles et des versions dans des dizaines de langues.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<sub><abbr title="How did you find me !?">[https://www.youtube.com/watch?v=dQw4w9WgXcQ •]</abbr></sub>
+
+=== Le saviez-vous ? ===
+
+* Le nom « YouTube » vient de l'anglais ''you'' (« toi ») et ''tube'', un mot familier pour la télévision
+* Jawed Karim a quitté l'entreprise assez tôt pour reprendre ses études
+* Le premier clip à dépasser '''1 milliard de vues''' est « Gangnam Style », en 2012
+
 === Les grandes étapes ===
 
 {| border="1" cellpadding="6"
@@ -32,6 +40,8 @@ Depuis, YouTube reste une filiale de Google (aujourd'hui Alphabet), ce qui lui a
 | 2006 || Rachat par Google
 |-
 | 2007 || Lancement du programme partenaire, qui permet aux créateurs de gagner de l'argent
+|-
+| 2012 || Un premier clip dépasse le milliard de vues
 |-
 | 2015 || Lancement de l'abonnement payant YouTube Red
 |-
