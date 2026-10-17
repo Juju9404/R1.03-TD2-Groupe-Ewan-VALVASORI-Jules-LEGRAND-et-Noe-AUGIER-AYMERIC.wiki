@@ -1,10 +1,34 @@
-= Qu'est ce que Youtube ? =
-''Aujourd'hui vous allez apprendre et comprendre l'histoire de la plateforme de visionnage de vidéos la plus connue :'' '''Youtube.''' 
-''En effet nous avons effectué des recherches à propos de cette célèbre platforme pour comprendre plus en détail comment elle fonctionne''
+== Qu'est-ce que YouTube ? ==
 
+[[https://raw.githubusercontent.com/Juju9404/R1.03-TD2-Groupe-Ewan-VALVASORI-Jules-LEGRAND-et-Noe-AUGIER-AYMERIC/main/ytb.jpg]]
 
-[https://www.youtube.com lien pour accèder au site de youtube]
+''Aujourd'hui, vous allez apprendre et comprendre l'histoire de la plateforme de visionnage de vidéos la plus connue :'' '''YouTube'''. Nous avons effectué des recherches pour comprendre en détail comment elle fonctionne, comment elle gagne de l'argent et quel est son impact sur la société.
+
+YouTube est une plateforme où chacun peut <u>regarder</u>, <u>publier</u> et <u>commenter</u> des vidéos gratuitement. Ce n'est pas seulement un site de divertissement : on y trouve aussi des cours, des tutoriels, de la musique et des actualités.
+
+=== Pourquoi avons-nous choisi ce sujet ? ===
+
+* C'est une plateforme que nous utilisons tous les jours
+* Son histoire est récente et bien documentée
+* Elle mélange technique, économie et culture
+* On y trouve des phénomènes surprenants, comme les '''YouTube Poop'''
+
+<blockquote>
+''« Broadcast Yourself »'' : le slogan de YouTube à ses débuts, qui signifie « diffusez-vous vous-même ».
+</blockquote>
+
+=== Ce que vous allez découvrir ===
+
+# L'histoire de YouTube
+# Son fonctionnement
+# Les YouTube Poop (YTP)
+# Son impact social
+# Son impact économique
+
+<s>Un simple site d'hébergement de vidéos</s> : YouTube est devenu un acteur majeur d'Internet.
+
+[https://www.youtube.com Accéder au site de YouTube]
 
 ----
 
-[https://github.com/Juju9404/R1.03-TD2-Groupe-Ewan-VALVASORI-Jules-LEGRAND-et-Noe-AUGIER-AYMERIC/wiki/2._Histoire-de-youtube Page suivante : L'histoire de YouTube →]
+[https://github.com/Juju9404/R1.03-TD2-Groupe-Ewan-VALVASORI-Jules-LEGRAND-et-Noe-AUGIER-AYMERIC/wiki/2._Histoire_de_youtube Page suivante : 2. Histoire de YouTube →]
