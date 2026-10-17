@@ -1,4 +1,49 @@
+== Histoire de YouTube ==
 
+YouTube est né il y a plus de vingt ans. En peu de temps, ce petit site créé par trois amis est devenu la '''première plateforme de vidéos au monde'''.
+
+=== 2.1 La création en 2005 ===
+
+YouTube a été fondé le '''14 février 2005''' par trois anciens employés de la société PayPal : '''Chad Hurley''', '''Steve Chen''' et '''Jawed Karim'''. L'idée était de permettre à n'importe qui de ''partager facilement des vidéos sur Internet'', ce qui était compliqué à l'époque.
+
+* La première vidéo, <u>« Me at the zoo »</u>, a été publiée le '''23 avril 2005''' par Jawed Karim
+* Elle dure seulement '''18 secondes''' et a été filmée au zoo de San Diego
+* Le site a été ouvert officiellement au public à la fin de l'année 2005
+
+<blockquote>
+''« Broadcast Yourself »'' : le slogan des débuts, qui signifie « diffusez-vous vous-même ».
+</blockquote>
+
+=== 2.2 Le rachat par Google ===
+
+Le succès est immédiat : en un an, le site attire des millions de visiteurs. En '''octobre 2006''', Google annonce le rachat de YouTube pour environ '''1,65 milliard de dollars''', payés en actions. Le rachat est finalisé en novembre 2006.
+
+Depuis, YouTube reste une filiale de Google (aujourd'hui Alphabet), ce qui lui a donné les moyens techniques et financiers de se développer dans le monde entier.
+
+=== Les grandes étapes ===
+
+{| border="1" cellpadding="6"
+|-
+! Année !! Événement
+|-
+| 2005 || Création de YouTube et mise en ligne de la première vidéo
+|-
+| 2006 || Rachat par Google
+|-
+| 2007 || Lancement du programme partenaire, qui permet aux créateurs de gagner de l'argent
+|-
+| 2015 || Lancement de l'abonnement payant YouTube Red
+|-
+| 2018 || YouTube Red devient YouTube Premium
+|-
+| 2020 || Lancement de YouTube Shorts, les vidéos courtes
+|}
+
+<s>Un simple site de vidéos amateurs</s> : en quelques années, YouTube est devenu un média à part entière.
+
+----
+
+[https://github.com/Juju9404/R1.03-TD2-Groupe-Ewan-VALVASORI-Jules-LEGRAND-et-Noe-AUGIER-AYMERIC/wiki/1._Introduction ← Page précédente] | [https://github.com/Juju9404/R1.03-TD2-Groupe-Ewan-VALVASORI-Jules-LEGRAND-et-Noe-AUGIER-AYMERIC/wiki/3._Fonctionnement-de-Youtube Page suivante →]
 
 
 [https://github.com/Juju9404/R1.03-TD2-Groupe-Ewan-VALVASORI-Jules-LEGRAND-et-Noe-AUGIER-AYMERIC/wiki/1._Introduction ← Page précédente] | [https://github.com/Juju9404/R1.03-TD2-Groupe-Ewan-VALVASORI-Jules-LEGRAND-et-Noe-AUGIER-AYMERIC/wiki/3._Fonctionnement-de-Youtube Page suivante →]
