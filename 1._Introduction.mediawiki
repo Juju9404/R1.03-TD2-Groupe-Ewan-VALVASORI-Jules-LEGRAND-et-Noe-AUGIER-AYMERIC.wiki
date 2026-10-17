@@ -2,33 +2,33 @@
 
 [[https://raw.githubusercontent.com/Juju9404/R1.03-TD2-Groupe-Ewan-VALVASORI-Jules-LEGRAND-et-Noe-AUGIER-AYMERIC/main/ytb.jpg]]
 
-''Aujourd'hui, vous allez apprendre et comprendre l'histoire de la plateforme de visionnage de vidéos la plus connue :'' '''YouTube'''. Nous avons effectué des recherches pour comprendre en détail comment elle fonctionne, comment elle gagne de l'argent et quel est son impact sur la société.
+''Aujourd'hui, vous allez apprendre et comprendre l'histoire de la plateforme de visionnage de vidéos la plus connue :'' '''YouTube'''. Nous avons effectué des recherches pour comprendre en détail '''comment elle fonctionne''', '''comment elle gagne de l'argent''' et '''quel est son impact''' sur la société.
 
-YouTube est une plateforme où chacun peut <u>regarder</u>, <u>publier</u> et <u>commenter</u> des vidéos gratuitement. Ce n'est pas seulement un site de divertissement : on y trouve aussi des cours, des tutoriels, de la musique et des actualités.
-
-=== Pourquoi avons-nous choisi ce sujet ? ===
-
-* C'est une plateforme que nous utilisons tous les jours
-* Son histoire est récente et bien documentée
-* Elle mélange technique, économie et culture
-* On y trouve des phénomènes surprenants, comme les '''YouTube Poop'''
+YouTube est une plateforme où chacun peut <u>regarder</u>, <u>publier</u> et <u>commenter</u> des vidéos gratuitement. Ce n'est pas seulement un site de divertissement : on y trouve aussi des cours, des tutoriels, de la musique et des actualités.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sub><abbr title="How did you found me !?">[https://www.youtube.com/watch?v=dQw4w9WgXcQ •]</abbr></sub>
 
 <blockquote>
 ''« Broadcast Yourself »'' : le slogan de YouTube à ses débuts, qui signifie « diffusez-vous vous-même ».
 </blockquote>
 
+=== Pourquoi avons-nous choisi ce sujet ? ===
+
+* '''Une plateforme du quotidien''' : nous l'utilisons tous les jours
+* '''Une histoire récente''' et bien documentée
+* '''Un sujet complet''' : il mélange technique, économie et culture
+* '''Des phénomènes surprenants''', comme les ''YouTube Poop''
+
 === Ce que vous allez découvrir ===
 
-# L'histoire de YouTube
-# Son fonctionnement
-# Les YouTube Poop (YTP)
-# Son impact social
-# Son impact économique
+# '''L'histoire''' de YouTube, de 2005 à aujourd'hui
+# '''Son fonctionnement''' : chaînes, vidéos et algorithme
+# '''Les YouTube Poop''' (YTP), un phénomène d'Internet
+# '''Son impact social'''
+# '''Son impact économique'''
 
 <s>Un simple site d'hébergement de vidéos</s> : YouTube est devenu un acteur majeur d'Internet.
 
-[https://www.youtube.com Accéder au site de YouTube]
+[https://www.youtube.com '''Accéder au site de YouTube''']
 
 ----
 
-[https://github.com/Juju9404/R1.03-TD2-Groupe-Ewan-VALVASORI-Jules-LEGRAND-et-Noe-AUGIER-AYMERIC/wiki/2._Histoire-de-youtube Page suivante : 2. Histoire de YouTube →]
+[https://github.com/Juju9404/R1.03-TD2-Groupe-Ewan-VALVASORI-Jules-LEGRAND-et-Noe-AUGIER-AYMERIC/wiki/2._Histoire-de-youtube '''Page suivante : 2. Histoire de YouTube →''']
