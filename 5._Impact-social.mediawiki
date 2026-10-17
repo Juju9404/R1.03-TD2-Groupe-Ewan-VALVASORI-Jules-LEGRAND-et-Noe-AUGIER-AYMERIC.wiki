@@ -20,3 +20,7 @@ style ="margin:auto"
 
 ===sources=== 
 #https://fr.wikipedia.org/wiki/YouTube#Formation_en_ligne
+
+----
+
+[https://github.com/Juju9404/R1.03-TD2-Groupe-Ewan-VALVASORI-Jules-LEGRAND-et-Noe-AUGIER-AYMERIC/wiki/4._Les_YTP ← Page précédente] | [https://github.com/Juju9404/R1.03-TD2-Groupe-Ewan-VALVASORI-Jules-LEGRAND-et-Noe-AUGIER-AYMERIC/wiki/6._Impact_%C3%A9conomique Page suivante →]
