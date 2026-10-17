@@ -1,5 +1,25 @@
+== comment youtube fonctione ?==
+
+=== création de compte===
+YouTube offre différentes fonctionnalités basées sur la vérification de l'utilisateur, telles que des fonctionnalités standard ou de base telles que le téléchargement de vidéos, la création de listes de lecture et l'utilisation de YouTube Music, avec des limites basées sur l'activité quotidienne (la vérification via le numéro de téléphone ou l'historique des chaînes augmente la disponibilité des fonctionnalités et les limites d'utilisation quotidiennes); les fonctionnalités intermédiaires ou supplémentaires comme les vidéos plus longues (plus de 15 minutes), la diffusion en direct, les miniatures personnalisées et la création de podcasts.
+
+=== droit d'auteurs===
+Au moment du téléchargement d'une vidéo, les utilisateurs de YouTube sont montrés un message leur demandant de ne pas violer les lois sur le droit d'auteur. Malgré ces conseils, de nombreux extraits non autorisés de matériel protégé par le droit d'auteur restent sur YouTube. YouTube ne voit pas de vidéos avant d’être mis en ligne, et il est laissé aux détenteurs de droits d’auteur d’émettre un avis de retrait DMCA conformément aux termes de la Loi sur la limitation de la responsabilité en matière d’atteinte au droit d’auteur en ligne. 
 
 
+====video identification====
+En juin 2007, YouTube a commencé les essais d'un système de détection automatique de vidéos téléchargées qui enfreignent le droit d'auteur. Le PDG de Google, Eric Schmidt, a considéré ce système comme nécessaire pour résoudre des poursuites telles que celle de Viacom, qui alléguait que YouTube profitait du contenu qu'il n'avait pas le droit de distribuer. Le système, qui s'appelait initialement "Video Identification"[149]][150 et qui est devenu plus tard connu sous le nom d'ID de contenu[151]], crée un fichier d'identification pour le matériel audio et vidéo protégé par le droit d'auteur, et le stocke dans une base de données. Lorsqu'une vidéo est téléchargée, elle est vérifiée par rapport à la base de données et signale la vidéo comme une violation du droit d'auteur si une correspondance est trouvée.[152] Lorsque cela se produit, le propriétaire du contenu a le choix de bloquer la vidéo pour la rendre invisible, de suivre les statistiques de visionnage de la vidéo ou d'ajouter des publicités à la vidéo.
+
+==les types de youtube==
+===youtube prenium===
+
+YouTube Premium '''(anciennement YouTube Red)''' est le service d'abonnement premium de YouTube. Il offre un streaming sans publicité, un accès à programmation originale, et lecture vidéo en arrière-plan et hors ligne sur les appareils mobiles. YouTube Premium a été initialement annoncé le 12 novembre 2014 comme "Music Key", un abonnement musique streaming service, et était destiné à intégrer et remplacer l'existant Google Play Musique "All Access" service.Le 28 octobre 2015, le service a été relancé sous le nom de YouTube Red, offrant un streaming sans publicité de toutes les vidéos et un accès à du contenu original exclusif. À partir de novembre Catégorie: 2016, Le service a 1,5 millions d'abonnés, avec un million supplémentaire sur une base d'essai gratuit. À partir de juin Catégorie: 2017, la première saison de YouTube Originals avait reçu 250 millions de vues au total.
+
+=== youtbue music===
+Le 28 septembre 2016, YouTube a nommé Lyor Cohen, le cofondateur de 300 Entertainment et ancien dirigeant de Warner Music Group, le Global Head of Music. Au début de 2018, Cohen a commencé à laisser entrevoir le lancement possible du nouveau service de streaming de musique par abonnement de YouTube, une plate-forme qui concurrencerait d'autres services tels que Spotify et Apple Music. Le 22 mai 2018, la plateforme de streaming musical nommée "YouTube Music" a été lancée pour les personnes qui écoutent principalement de la musique sur YouTube.
+
+==sources==
+#https://en.wikipedia.org/wiki/YouTube#Features
 
 ----
 
