@@ -1,6 +1,18 @@
 == Youtube et l'argent, une histoire difficile ?==
-=== les gains===
+=== le boycott===
+En mars 2017, le gouvernement du Royaume-Uni a retiré ses campagnes publicitaires de YouTube, après des informations selon lesquelles ses publicités étaient apparues sur des vidéos contenant du contenu extrémiste. Le gouvernement a exigé l'assurance que sa publicité serait "livrée de manière sûre et appropriée". Le journal , ainsi que d'autres grandes marques britanniques et américaines, ont également suspendu leur publicité sur YouTube en réponse à leur publicité apparaissant presque offensante. Google a déclaré qu'il avait "entamé un examen approfondi de nos politiques publicitaires et a pris l'engagement du public de mettre en place des changements qui donnent aux marques plus de contrôle sur l'endroit où leurs publicités apparaissent"
+
+===les gains===
+En mai 2007,'''YouTube''' a lancé son programme de partenariat ''(YPP)'', un système basé sur AdSense qui permet à l'uploader de la vidéo de partager les revenus produits par la publicité sur le site. YouTube prend généralement 45 pour cent des revenus publicitaires des vidéos dans le programme de partenariat, avec 55% allant à l'uploader. Il y a plus de deux millions de membres du programme de partenariat YouTube. Selon TubeMogul, en 2013, une publicité pré-roll sur YouTube (qui est affichée avant le début de la vidéo) raporte en moyenne 7,60 $ pour 1000 vues. Habituellement, pas plus de la moitié des vidéos éligibles ont une publicité pré-roll, en raison d'un manque d'annonceurs intéressés.
+
 <img width="330" height="186" alt="image" src="https://github.com/user-attachments/assets/0203fcdf-5e77-4d88-aa93-b0da4dd2864a" />
+<blockquote>
+graphe des gains de youtube
+</blockquote>
+
+=== les partenarias===
+YouTube a conclu un partenariat de marketing et de publicité avec NBC en juin 2006. En mars 2007, il a conclu un accord avec la BBC pour trois chaînes avec du contenu de la BBC, un pour les nouvelles et deux pour le divertissement. En novembre 2008, YouTube a conclu un accord avec MGM, Lions Gate Entertainment et CBS, permettant aux compagnies de publier des films complets et des épisodes télévisés sur le site, accompagnés de publicités dans une section pour les téléspectateurs américains appelée "Shows". Cette décision visait à créer de la concurrence avec des sites Web tels que Hulu, qui présente du matériel de NBC, Fox et Disney. En novembre 2009, YouTube a lancé une version de "Shows" disponible pour les téléspectateurs britanniques, offrant environ 4 000 spectacles complets de plus de 60 partenaires. En janvier 2010, YouTube a introduit un service de location de films disponible dans de nombreux pays, et des émissions de télévision peuvent être achetées dans plusieurs pays. Le service offre plus de 6.000 films
+
 
 
 
