@@ -1,36 +1,41 @@
-==La place de youtube dans le monde social==
+== La place de YouTube dans le monde social ==
 
 <img width="1488" height="837" alt="image" src="https://github.com/user-attachments/assets/12755189-2c4f-4bea-a40b-94efb3f1ab48" />
 
+=== La place de YouTube dans Internet ===
 
-===La place de youtube dans internet===
-Selon une étude réalisée par Cisco ''en 2017'', les vidéo représente près de '''70 %''' de l’ensemble du trafic Internet grand public. Les vidéo youtube que l'on peut penser uniquement à but de divertissement, servent en réalité aussi à faire découvrir des techniques, des théories, des pensées... .
+Selon une étude réalisée par Cisco ''en 2017'', les vidéos représentent près de '''70 %''' de l'ensemble du trafic Internet grand public. Les vidéos YouTube, que l'on peut penser uniquement à but de divertissement, servent en réalité aussi à faire découvrir des techniques, des théories, des pensées...
 
-===La place de youtube chez les médias===
-C'est car youtube n'est pas seulement composé de vidéo à but de divertiseement que beaucoup de médias traditionels ont commencé à proposer et à intensifier leurs services informationels sur youtube, et nous avons meme certains médias uniquement présent sur youtube (nous pouvons citer "Blast" par exemple). On parle aussi parfois de média alternatif pour les médias qui ne reprennent par les cadres des médias traditionels.
+=== La place de YouTube chez les médias ===
 
-===la place de youtube chez les sociétées===
-Les grandes sociétés de production ont utilisé YouTube pour accroître leur public. Les créateurs indépendants ont réalisé des vidéo très populaire à très peu de coûts ou d'efforts ''par rapport aux moyens déployé par des médias traditionels''.
+C'est parce que YouTube n'est pas seulement composé de vidéos à but de divertissement que beaucoup de médias traditionnels ont commencé à proposer et à intensifier leurs services informationnels sur YouTube, et nous avons même certains médias uniquement présents sur YouTube (nous pouvons citer « Blast » par exemple). On parle aussi parfois de média alternatif pour les médias qui ne reprennent pas les cadres des médias traditionnels.
+
+=== La place de YouTube chez les sociétés ===
+
+Les grandes sociétés de production ont utilisé YouTube pour accroître leur public. Les créateurs indépendants ont réalisé des vidéos très populaires à très peu de coûts ou d'efforts ''par rapport aux moyens déployés par des médias traditionnels''.
+
 Parallèlement, de vieilles célébrités des médias se sont déplacées sur le site Web à l'invitation d'une direction de YouTube qui a été témoin de créateurs de contenu précoces qui ont accumulé énormément d'abonnés et ont perçu des tailles d'audience potentiellement plus grandes que celle réalisable par la télévision.
 
-===youtube dans l'apprentisage===
-le conservateur de TED Chris Anderson a fait référence à plusieurs contributeurs de YouTube et a affirmé que "ce que Gutenberg a fait pour l'écriture, la vidéo en ligne peut maintenant le faire pour la communication en face à face." Anderson a affirmé qu'il n'est pas farfelu de dire que la vidéo en ligne accélérera considérablement l'avancée scientifique, et que les contributeurs vidéo pourraient être sur le point de lancer "le plus grand cycle d'apprentissage de l'histoire humaine."
+=== YouTube dans l'apprentissage ===
 
+Le conservateur de TED Chris Anderson a fait référence à plusieurs contributeurs de YouTube et a affirmé que « ce que Gutenberg a fait pour l'écriture, la vidéo en ligne peut maintenant le faire pour la communication en face à face. » Anderson a affirmé qu'il n'est pas farfelu de dire que la vidéo en ligne accélérera considérablement l'avancée scientifique, et que les contributeurs vidéo pourraient être sur le point de lancer « le plus grand cycle d'apprentissage de l'histoire humaine. »
 
-=== youtube avec les minoritées===
-Le Washington Post a rapporté qu'une part disproportionnée des chaînes les plus souscrites de YouTube présente des minorités, contrastant avec la télévision grand public dans laquelle les étoiles sont largement blanches. Une étude du Pew Research Center a rapporté le développement du « journalisme visuel », dans lequel les témoins oculaires et les organismes de presse établis partagent la création de contenu. L'étude a également conclu que YouTube devenait une plate-forme importante par laquelle les gens acquièrent des nouvelles.
+=== YouTube avec les minorités ===
 
+Le Washington Post a rapporté qu'une part disproportionnée des chaînes les plus souscrites de YouTube présente des minorités, contrastant avec la télévision grand public dans laquelle les étoiles sont largement blanches. Une étude du Pew Research Center a rapporté le développement du « journalisme visuel », dans lequel les témoins oculaires et les organismes de presse établis partagent la création de contenu. L'étude a également conclu que YouTube devenait une plateforme importante par laquelle les gens acquièrent des nouvelles.
 
+=== La face cachée de YouTube ? ===
 
-=== la face cachée de youtube ?===
-{| class ="wikitable"
-style ="margin:auto"
-| Bien que youtube dis limiter les contenus problèmatiques, de nombreuses personnes se lèvent pour protester contre ce mensonge. en effet, youtube ne gère pas les droit d'auteurs correctement et nombreux sont ceux qui proteste en disant que youtube supprime les vidéo de manière subjectives, indépendament de l'utilisation ou non de contenu protèger. de plus, les contenus illégaux prolifèrent facilement sur youtube (vidéos d'executions, vidéo de violances physiques, psychiques ou sexuelles...||  La non restriction des contenus problèmatiques, fait de youtube un outil de propagande et d'endoctrination important. en effet, youtube étant disponnible même aux plus jeunes, la présence de contenu violent est un problème grave pour l'enfant, et pour sa libertée de penser. beaucoup de vidéo défendants des génocides, des viols ou des meurtres sont disponibles sur youtube.
+{| class="wikitable" style="margin:auto"
+|-
+| Bien que YouTube dise limiter les contenus problématiques, de nombreuses personnes se lèvent pour protester contre ce mensonge. En effet, YouTube ne gère pas les droits d'auteur correctement, et nombreux sont ceux qui protestent en disant que YouTube supprime les vidéos de manière subjective, indépendamment de l'utilisation ou non de contenu protégé. De plus, les contenus illégaux prolifèrent facilement sur YouTube (vidéos d'exécutions, vidéos de violences physiques, psychiques ou sexuelles...). || La non-restriction des contenus problématiques fait de YouTube un outil de propagande et d'endoctrinement important. En effet, YouTube étant disponible même aux plus jeunes, la présence de contenu violent est un problème grave pour l'enfant et pour sa liberté de penser. Beaucoup de vidéos défendant des génocides, des viols ou des meurtres sont disponibles sur YouTube.
 |}
 
-===sources=== 
-#https://fr.wikipedia.org/wiki/YouTube#Formation_en_ligne
-#souce image : https://www.makeuseof.com/is-youtube-social-media/
+== Sources ==
+
+# https://fr.wikipedia.org/wiki/YouTube#Formation_en_ligne
+# Source de l'image : https://www.makeuseof.com/is-youtube-social-media/
+
 ----
 
 [https://github.com/Juju9404/R1.03-TD2-Groupe-Ewan-VALVASORI-Jules-LEGRAND-et-Noe-AUGIER-AYMERIC/wiki/4._Les-YTP ← Page précédente] | [https://github.com/Juju9404/R1.03-TD2-Groupe-Ewan-VALVASORI-Jules-LEGRAND-et-Noe-AUGIER-AYMERIC/wiki/6._Impact-%C3%A9conomique Page suivante →]
