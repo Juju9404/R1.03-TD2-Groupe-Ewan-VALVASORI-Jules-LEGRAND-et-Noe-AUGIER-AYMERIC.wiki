@@ -1,4 +1,6 @@
 == Youtube et l'argent, une histoire difficile ?==
+=== les gains===
+<img width="330" height="186" alt="image" src="https://github.com/user-attachments/assets/0203fcdf-5e77-4d88-aa93-b0da4dd2864a" />
 
 
 
@@ -8,5 +10,5 @@
 
 
 
-=== sources===
-#https://en.wikipedia.org/wiki/YouTube#Social_impact
+== sources==
+* [https://en.wikipedia.org/wiki/YouTube#Social_impact Page Wikipedia]
