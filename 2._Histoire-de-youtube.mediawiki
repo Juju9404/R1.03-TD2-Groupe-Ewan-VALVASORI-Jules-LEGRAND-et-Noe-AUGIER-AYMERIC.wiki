@@ -12,7 +12,7 @@ YouTube a été fondé le '''14 février 2005''' par trois anciens employés de 
 
 <img src="https://raw.githubusercontent.com/Juju9404/R1.03-TD2-Groupe-Ewan-VALVASORI-Jules-LEGRAND-et-Noe-AUGIER-AYMERIC/main/ytbcrea.webp" width="420" alt="Les fondateurs de YouTube">
 
-''Les fondateurs de YouTube : ils ont lancé la plateforme en 2005.''
+''Les fondateurs de YouTube : ils ont lancé la plateforme en 2005.''<br>
 ''(Dans l'ordre de gauche à droite : Chad Hurley, Steve Chen et Jawed Karim''
 
 === 2.2 Le rachat par Google ===
