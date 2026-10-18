@@ -17,14 +17,6 @@ YouTube est une plateforme où chacun peut <u>regarder</u>, <u>publier</u> et <u
 * '''Un sujet complet''' : il mélange technique, économie et culture
 * '''Des phénomènes surprenants''', comme les ''YouTube Poop''
 
-=== Ce que vous allez découvrir ===
-
-# '''L'histoire''' de YouTube, de 2005 à aujourd'hui
-# '''Son fonctionnement''' : chaînes, vidéos et algorithme
-# '''Les YouTube Poop''' (YTP), un phénomène d'Internet
-# '''Son impact social'''
-# '''Son impact économique'''
-
 <s>Un simple site d'hébergement de vidéos</s> : YouTube est devenu un acteur majeur d'Internet.
 
 [https://www.youtube.com '''Accéder au site de YouTube''']
