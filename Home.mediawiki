@@ -4,7 +4,7 @@
 
 '''Tout savoir sur YouTube''' : ''son histoire, son fonctionnement, ses phénomènes les plus étranges et son impact sur le monde.''
 
-Ce wiki a été réalisé dans le cadre de la ressource <u>R1.03</u>. Vous y trouverez le résultat de nos recherches, présentées page par page. Nous vous conseillons de les lire '''dans l'ordre''', mais vous pouvez aussi aller directement à la partie qui vous intéresse.
+Ce wiki a été réalisé dans le cadre de la ressource <u>R1.03</u>. Vous y trouverez le résultat de nos recherches, présenté page par page. Nous vous conseillons de les lire '''dans l'ordre''', mais vous pouvez aussi aller directement à la partie qui vous intéresse.
 
 <blockquote>
 ''« Broadcast Yourself »'' : le slogan des débuts de YouTube.
@@ -18,12 +18,6 @@ Ce wiki a été réalisé dans le cadre de la ressource <u>R1.03</u>. Vous y tro
 * [https://github.com/Juju9404/R1.03-TD2-Groupe-Ewan-VALVASORI-Jules-LEGRAND-et-Noe-AUGIER-AYMERIC/wiki/4._Les-YTP '''4. Youtube Poop'''] : ''un phénomène d'Internet''
 * [https://github.com/Juju9404/R1.03-TD2-Groupe-Ewan-VALVASORI-Jules-LEGRAND-et-Noe-AUGIER-AYMERIC/wiki/5._Impact-social '''5. Impact social de YouTube'''] : ''ce que la plateforme a changé dans la société''
 * [https://github.com/Juju9404/R1.03-TD2-Groupe-Ewan-VALVASORI-Jules-LEGRAND-et-Noe-AUGIER-AYMERIC/wiki/6._Impact-%C3%A9conomique '''6. Impact économique'''] : ''la publicité, les créateurs et l'argent''
-
-=== Comment lire ce wiki ? ===
-
-# Commencez par l'introduction
-# Suivez les liens « Page suivante » en bas de chaque page
-# Revenez ici à tout moment pour choisir une autre partie
 
 ----
 
