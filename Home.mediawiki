@@ -6,10 +6,6 @@
 
 Ce wiki a été réalisé dans le cadre de la ressource <u>R1.03</u>. Vous y trouverez le résultat de nos recherches, présenté page par page. Nous vous conseillons de les lire '''dans l'ordre''', mais vous pouvez aussi aller directement à la partie qui vous intéresse.
 
-<blockquote>
-''« Broadcast Yourself »'' : le slogan des débuts de YouTube.
-</blockquote>
-
 === Sommaire ===
 
 * [https://github.com/Juju9404/R1.03-TD2-Groupe-Ewan-VALVASORI-Jules-LEGRAND-et-Noe-AUGIER-AYMERIC/wiki/1._Introduction '''1. Introduction'''] : ''qu'est-ce que YouTube, et pourquoi ce sujet ?''
